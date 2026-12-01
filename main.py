@@ -126,7 +126,7 @@ def run():
   if g.get('status')=='done':return
   n=g['game']
   if n!=CG:
-   CG=n;T.clear();KL.clear();r=g.get('opponent_rating')or 0;CT=25*(r>1150)-25*(r<900);L=(4000,16000,36000)[(r>700)+(r>1100)]
+   CG=n;T.clear();KL.clear();r=g.get('opponent_rating')or 0;CT=25*(r>1150)-25*(r<900);L=(4000,15000,30000)[(r>700)+(r>1100)]
   while g.get('status')=='your_move':
    w,q=parse(g['position'])
    lg,_=moves(w);el=g.get('legal_moves') or []
